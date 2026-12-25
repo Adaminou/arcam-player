@@ -123,9 +123,11 @@ dotnet build src\LecteurArcam -p:Platform=x64               # app
 
 </details>
 
-## Credits
+## Credits / Disclaimer
 
 Exports use [FFmpeg](https://ffmpeg.org) ([gyan.dev](https://www.gyan.dev/ffmpeg/builds/) build, GPLv3). Its license ships with the app.
+
+Although Arcam Player is focused on clips, it also works very well for everyday viewing of any type of video file (movies, YouTube videos, clips, etc.).
 
 This app is not completely finished yet and will keep changing over time, so remember to check for updates. I plan to make it open source once I consider the project complete. That said, thank you for using it! If you have feedback or a bug to report, contact me on Discord: anekiw
 
