@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/Adaminou/arcam-player/releases/latest"><img src="https://img.shields.io/github/v/release/Adaminou/arcam-player?style=flat-square&label=version&color=41b8ff&labelColor=16161a" alt="Dernière version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-41b8ff?style=flat-square&labelColor=16161a" alt="Windows 10 et 11">
-  <a href="https://www.virustotal.com/gui/file/ad39566acdf539ea70579f51be4b2d4fc4ec6efe3a2d9fbbc50a38d4fe539c63"><img src="https://img.shields.io/badge/VirusTotal-rapport-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="Rapport VirusTotal"></a>
+  <a href="https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0"><img src="https://img.shields.io/badge/VirusTotal-rapport-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="Rapport VirusTotal"></a>
 </p>
 
 <p align="center">
@@ -61,13 +61,13 @@ L'installateur n'est pas signé : Windows ne peut pas dire qui l'a créé. Le fi
 
 | Fichier | SHA-256 | VirusTotal | Microsoft Defender |
 |---|---|---|---|
-| `ArcamPlayer-Setup-1.0.9.exe` (installateur) | `ad39566acdf539ea70579f51be4b2d4fc4ec6efe3a2d9fbbc50a38d4fe539c63` | [Rapport](https://www.virustotal.com/gui/file/ad39566acdf539ea70579f51be4b2d4fc4ec6efe3a2d9fbbc50a38d4fe539c63) | Aucune menace détectée le 24 décembre 2026 |
-| `ArcamPlayer.exe` (application installée) | `fc922b24bed8558f3df265eebdd4741bd3c52f8d9b91d854a29d354c68480f91` | [Rapport](https://www.virustotal.com/gui/file/fc922b24bed8558f3df265eebdd4741bd3c52f8d9b91d854a29d354c68480f91) | Aucune menace détectée le 24 décembre 2026 |
+| `ArcamPlayer-Setup-1.0.10.exe` (installateur) | `ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0` | [Rapport](https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0) | Aucune menace détectée le 25 décembre 2026 |
+| `ArcamPlayer.exe` (application installée) | `1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678` | [Rapport](https://www.virustotal.com/gui/file/1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678) | Aucune menace détectée le 25 décembre 2026 |
 
 Dans PowerShell, depuis le dossier du téléchargement :
 
 ```powershell
-Get-FileHash .\ArcamPlayer-Setup-1.0.9.exe -Algorithm SHA256
+Get-FileHash .\ArcamPlayer-Setup-1.0.10.exe -Algorithm SHA256
 ```
 
 <details>
@@ -77,7 +77,7 @@ Get-FileHash .\ArcamPlayer-Setup-1.0.9.exe -Algorithm SHA256
 
 <img src="docs/assets/defender-scan.png" alt="Analyse de l'installateur par Microsoft Defender" width="100%">
 
-L'installateur et l'application 1.0.9 ont été analysés avec les définitions 1.467.149.0. Pour analyser votre copie, clic droit sur le fichier, puis **Analyser avec Microsoft Defender**.
+L'installateur et l'application 1.0.10 ont été analysés avec les définitions 1.467.162.0. Pour analyser votre copie, clic droit sur le fichier, puis **Analyser avec Microsoft Defender**.
 
 </details>
 
