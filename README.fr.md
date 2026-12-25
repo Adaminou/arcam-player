@@ -41,11 +41,11 @@ Un clip modifié est exporté dans un nouveau fichier et l'original reste intact
 
 - Vitesse de 0,25x à 2x
 - Zoom intégré
-- Mode PiP qui affiche la vidéo dans une petite fenêtre flottante qui reste au premier plan
-- Volume jusqu'à 150 % pour les enregistrements trop faibles
-- Albums, pour ranger des clips sans déplacer les fichiers
+- Mode PiP
+- Volume booster
+- Albums et système de tri
 
-… et d'autres options
+… ainsi que d'autres options
 
 ## Installation
 
@@ -81,7 +81,7 @@ L'installateur et l'application 1.0.10 ont été analysés avec les définitions
 
 </details>
 
-Arcam Player tourne en local et ne collecte donc aucune donnée. Il n'envoie pas les clips en ligne et n'y cherche pas de mises à jour. S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir sa page dans le Microsoft Store. La désinstallation se fait depuis les paramètres Windows.
+Arcam Player tourne en local et ne collecte donc aucune donnée. Vos clips ne sont jamais publiés en ligne et aucune recherche de mise à jour automatique n'est effectuée. S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir sa page dans le Microsoft Store. La désinstallation se fait depuis les paramètres Windows.
 
 ## Raccourcis
 
@@ -112,7 +112,7 @@ La plupart se changent dans **Paramètres > Raccourcis**.
 
 <br>
 
-C# et WinUI 3 sur .NET 8, avec FFmpeg pour les exports. Le code source n'est pas publié dans ce dépôt. Pour le compiler, il faut le SDK .NET 8, et Inno Setup 6 pour l'installateur :
+C# et WinUI 3 sur .NET 8, avec FFmpeg pour les exports. Le code source n'est (pour l'instant) pas publié dans ce repository. Pour le compiler, il faudra le SDK .NET 8, et Inno Setup 6 pour l'installateur :
 
 ```powershell
 dotnet test LecteurArcam.sln                                # tests
@@ -127,6 +127,6 @@ dotnet build src\LecteurArcam -p:Platform=x64               # application
 
 Les exports utilisent [FFmpeg](https://ffmpeg.org) (version [gyan.dev](https://www.gyan.dev/ffmpeg/builds/), GPLv3). Sa licence est fournie avec l'application.
 
-Cette application n'est pas encore complètement finie et est sujette à des modifications au fil du temps. Pensez à toujours vérifier les mises à jour. Cela dit, je vous remercie de l'utiliser, si vous avez un feedback ou un bug à signaler, contactez-moi sur Discord : anekiw
+Cette application n'est pas encore complètement finie et est sujette à des modifications au fil du temps. Pensez à toujours vérifier les mises à jour. Il est prévu qu'elle passe open-source lorsque je jugerai le projet complet. Cela dit, je vous remercie de l'utiliser, si vous avez un feedback ou un bug à signaler, contactez-moi sur Discord : anekiw
 
 <sub>Les jeux montrés appartiennent à leurs propriétaires respectifs. Arcam Player n'est ni affilié à eux ni approuvé par eux, pas plus que par AMD, NVIDIA, Medal, Microsoft ou Discord.</sub>

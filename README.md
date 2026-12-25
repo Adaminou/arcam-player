@@ -41,11 +41,11 @@ An edited clip is exported as a new file and the original stays intact
 
 - Playback speed from 0.25x to 2x
 - Built-in zoom
-- PiP mode, which plays the video in a small floating window that stays on top
-- Volume up to 150% for quiet recordings
-- Albums, to group clips without moving the files
+- PiP mode
+- Volume booster
+- Albums and sorting system
 
-… and more
+… as well as other options
 
 ## Install
 
@@ -81,7 +81,7 @@ The 1.0.10 installer and app were scanned with definitions 1.467.162.0. To scan 
 
 </details>
 
-Arcam Player runs locally, so it collects no data. It does not upload clips or look for updates online. If Windows is missing the extension a clip needs, the app can open its page in the Microsoft Store. You can uninstall it from Windows Settings.
+Arcam Player runs locally, so it collects no data. Your clips are never published online, and the app never checks for updates automatically. If Windows is missing the extension a clip needs, the app can open its page in the Microsoft Store. You can uninstall it from Windows Settings.
 
 ## Shortcuts
 
@@ -112,7 +112,7 @@ Most of them can be changed in **Settings > Shortcuts**.
 
 <br>
 
-C# and WinUI 3 on .NET 8, with FFmpeg for exports. The source code is not published in this repository. Building it requires the .NET 8 SDK, and Inno Setup 6 for the installer:
+C# and WinUI 3 on .NET 8, with FFmpeg for exports. The source code is not published in this repository (for now). Building it will require the .NET 8 SDK, and Inno Setup 6 for the installer:
 
 ```powershell
 dotnet test LecteurArcam.sln                                # tests
@@ -127,6 +127,6 @@ dotnet build src\LecteurArcam -p:Platform=x64               # app
 
 Exports use [FFmpeg](https://ffmpeg.org) ([gyan.dev](https://www.gyan.dev/ffmpeg/builds/) build, GPLv3). Its license ships with the app.
 
-This app is not completely finished yet and will keep changing over time, so remember to check for updates. That said, thank you for using it! If you have feedback or a bug to report, contact me on Discord: anekiw
+This app is not completely finished yet and will keep changing over time, so remember to check for updates. I plan to make it open source once I consider the project complete. That said, thank you for using it! If you have feedback or a bug to report, contact me on Discord: anekiw
 
 <sub>The games shown belong to their respective owners. Arcam Player is not affiliated with or endorsed by them, or by AMD, NVIDIA, Medal, Microsoft or Discord.</sub>
