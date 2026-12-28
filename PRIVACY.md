@@ -1,12 +1,12 @@
-# Arcams Player: Privacy Policy
+# Arcam Player: Privacy Policy
 
 **English** · [Français](#politique-de-confidentialité)
 
-Last updated: December 26, 2026
+Last updated: December 28, 2026
 
-This policy applies to Arcams Player for Windows, published by Arcams. It also covers the GitHub version, named Arcam Player.
+This policy applies to Arcam Player for Windows, published by Arcams, on the Microsoft Store and GitHub.
 
-**Arcams Player collects no data.** It runs entirely on your PC. It has no account, ads, telemetry or analytics.
+**Arcam Player collects no data.** It runs entirely on your PC. It has no account, ads, telemetry or analytics.
 
 ## Your clips
 
@@ -22,7 +22,7 @@ With the Microsoft Store version, Windows deletes this data when you uninstall t
 
 ## Internet
 
-Arcams Player sends nothing over the internet and does not check for updates by itself. The Microsoft Store can update the app, depending on your Windows settings.
+Arcam Player sends nothing over the internet and does not check for updates by itself. The Microsoft Store can update the app, depending on your Windows settings.
 
 If Windows is missing the extension needed to play a clip, the app can open that extension's page in the Microsoft Store. The Microsoft Store is covered by the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 
@@ -34,13 +34,13 @@ Any change to this policy will be published on this page with a new date. For qu
 
 # Politique de confidentialité
 
-[English](#arcams-player-privacy-policy) · **Français**
+[English](#arcam-player-privacy-policy) · **Français**
 
-Dernière mise à jour : 26 décembre 2026
+Dernière mise à jour : 28 décembre 2026
 
-Cette politique concerne Arcams Player pour Windows, publié par Arcams. Elle couvre aussi la version GitHub, nommée Arcam Player.
+Cette politique concerne Arcam Player pour Windows, publié par Arcams, sur le Microsoft Store et GitHub.
 
-**Arcams Player ne collecte aucune donnée.** L'application fonctionne entièrement sur votre PC, sans compte, publicité, télémétrie ni statistiques.
+**Arcam Player ne collecte aucune donnée.** L'application fonctionne entièrement sur votre PC, sans compte, publicité, télémétrie ni statistiques.
 
 ## Vos clips
 
@@ -56,7 +56,7 @@ Avec la version Microsoft Store, Windows supprime ces données à la désinstall
 
 ## Internet
 
-Arcams Player n'envoie rien sur Internet et ne vérifie pas lui-même les mises à jour. Le Microsoft Store peut mettre l'application à jour, selon vos réglages Windows.
+Arcam Player n'envoie rien sur Internet et ne vérifie pas lui-même les mises à jour. Le Microsoft Store peut mettre l'application à jour, selon vos réglages Windows.
 
 S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir la page de cette extension dans le Microsoft Store. Celui-ci est couvert par la [déclaration de confidentialité de Microsoft](https://privacy.microsoft.com/privacystatement).
 
