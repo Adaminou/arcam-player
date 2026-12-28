@@ -9,7 +9,7 @@
   <a href="https://github.com/Adaminou/arcam-player/releases/latest"><img src="https://img.shields.io/github/v/release/Adaminou/arcam-player?style=flat-square&label=release&color=41b8ff&labelColor=16161a" alt="Latest release"></a>
   <a href="https://apps.microsoft.com/detail/9PM9BZPB1SM7"><img src="https://img.shields.io/badge/Microsoft_Store-download-41b8ff?style=flat-square&amp;labelColor=16161a&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNOCA2VjQuNUEyLjUgMi41IDAgMCAxIDEwLjUwMCAyaDNBMi41MDAgMi41MDAgMCAwIDEgMTYgNC41MDBWNmg1djEyLjUwMEEyLjUwMCAyLjUwMCAwIDAgMSAxOC41MDAgMjFoLTEzQTIuNTAwIDIuNTAwIDAgMCAxIDMgMTguNTAwVjZabTEuODAwIDBoNC40MDBWNC41MDBhLjcuNyAwIDAgMC0uNy0uN2gtM2EuNy43IDAgMCAwLS43LjdaTTcuNzAwIDkuMjAwdjMuOTAwaDMuOTAwVjkuMjAwWm00LjcwMCAwdjMuOTAwaDMuOTAwVjkuMjAwWm0tNC43MDAgNC43MDB2My45MDBoMy45MDB2LTMuOTAwWm00LjcwMCAwdjMuOTAwaDMuOTAwdi0zLjkwMFoiLz48L3N2Zz4%3D" alt="Get it from the Microsoft Store"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-41b8ff?style=flat-square&labelColor=16161a" alt="Windows 10 and 11">
-  <a href="https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0"><img src="https://img.shields.io/badge/VirusTotal-report-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="VirusTotal report"></a>
+  <a href="https://www.virustotal.com/gui/file/2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3"><img src="https://img.shields.io/badge/VirusTotal-report-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="VirusTotal report"></a>
 </p>
 
 <p align="center">
@@ -62,13 +62,13 @@ The installer is not code-signed, so Windows can't tell you who made it. You can
 
 | File | SHA-256 | VirusTotal | Microsoft Defender |
 |---|---|---|---|
-| `ArcamPlayer-Setup-1.0.10.exe` (installer) | `ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0` | [Report](https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0) | No threats found on 25 December 2026 |
-| `ArcamPlayer.exe` (installed app) | `1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678` | [Report](https://www.virustotal.com/gui/file/1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678) | No threats found on 25 December 2026 |
+| `ArcamPlayer-Setup-1.0.12.exe` (installer) | `2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3` | [Report](https://www.virustotal.com/gui/file/2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3) | No threats found on 28 December 2026 |
+| `ArcamPlayer.exe` (installed app) | `778df590a27bb7d88c8329cfc83f894b73b48af4fb04ca72b8d9bad95e1311b4` | [Report](https://www.virustotal.com/gui/file/778df590a27bb7d88c8329cfc83f894b73b48af4fb04ca72b8d9bad95e1311b4) | No threats found on 28 December 2026 |
 
 In PowerShell, from the folder that contains the download:
 
 ```powershell
-Get-FileHash .\ArcamPlayer-Setup-1.0.10.exe -Algorithm SHA256
+Get-FileHash .\ArcamPlayer-Setup-1.0.12.exe -Algorithm SHA256
 ```
 
 <details>
@@ -78,11 +78,11 @@ Get-FileHash .\ArcamPlayer-Setup-1.0.10.exe -Algorithm SHA256
 
 <img src="docs/assets/defender-scan.png" alt="Microsoft Defender scan of the installer" width="100%">
 
-The 1.0.10 installer and app were scanned with definitions 1.467.162.0. To scan your own copy, right-click the file and select **Scan with Microsoft Defender**.
+The 1.0.12 installer and app were scanned with definitions 1.467.208.0. To scan your own copy, right-click the file and select **Scan with Microsoft Defender**.
 
 </details>
 
-Arcam Player runs locally, so it collects no data. Your clips are never published online, and the app never checks for updates automatically. If Windows is missing the extension a clip needs, the app can open its page in the Microsoft Store. You can uninstall it from Windows Settings.
+Arcam Player runs locally, so it collects no data. Your clips are never published online, and the app never checks for updates automatically: it contacts GitHub only when you click "Check" in Settings. If Windows is missing the extension a clip needs, the app can open its page in the Microsoft Store. You can uninstall it from Windows Settings.
 
 ## Shortcuts
 

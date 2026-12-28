@@ -9,7 +9,7 @@
   <a href="https://github.com/Adaminou/arcam-player/releases/latest"><img src="https://img.shields.io/github/v/release/Adaminou/arcam-player?style=flat-square&label=version&color=41b8ff&labelColor=16161a" alt="Dernière version"></a>
   <a href="https://apps.microsoft.com/detail/9PM9BZPB1SM7"><img src="https://img.shields.io/badge/Microsoft_Store-t%C3%A9l%C3%A9charger-41b8ff?style=flat-square&amp;labelColor=16161a&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNOCA2VjQuNUEyLjUgMi41IDAgMCAxIDEwLjUwMCAyaDNBMi41MDAgMi41MDAgMCAwIDEgMTYgNC41MDBWNmg1djEyLjUwMEEyLjUwMCAyLjUwMCAwIDAgMSAxOC41MDAgMjFoLTEzQTIuNTAwIDIuNTAwIDAgMCAxIDMgMTguNTAwVjZabTEuODAwIDBoNC40MDBWNC41MDBhLjcuNyAwIDAgMC0uNy0uN2gtM2EuNy43IDAgMCAwLS43LjdaTTcuNzAwIDkuMjAwdjMuOTAwaDMuOTAwVjkuMjAwWm00LjcwMCAwdjMuOTAwaDMuOTAwVjkuMjAwWm0tNC43MDAgNC43MDB2My45MDBoMy45MDB2LTMuOTAwWm00LjcwMCAwdjMuOTAwaDMuOTAwdi0zLjkwMFoiLz48L3N2Zz4%3D" alt="Télécharger sur le Microsoft Store"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-41b8ff?style=flat-square&labelColor=16161a" alt="Windows 10 et 11">
-  <a href="https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0"><img src="https://img.shields.io/badge/VirusTotal-rapport-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="Rapport VirusTotal"></a>
+  <a href="https://www.virustotal.com/gui/file/2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3"><img src="https://img.shields.io/badge/VirusTotal-rapport-41b8ff?style=flat-square&labelColor=16161a&logo=virustotal&logoColor=white" alt="Rapport VirusTotal"></a>
 </p>
 
 <p align="center">
@@ -62,13 +62,13 @@ L'installateur n'est pas signé : Windows ne peut pas dire qui l'a créé. Le fi
 
 | Fichier | SHA-256 | VirusTotal | Microsoft Defender |
 |---|---|---|---|
-| `ArcamPlayer-Setup-1.0.10.exe` (installateur) | `ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0` | [Rapport](https://www.virustotal.com/gui/file/ff751c362d1bf9c81d64d2e9c8c4c34aabaa0557b56bc849359bcc30f52c52b0) | Aucune menace détectée le 25 décembre 2026 |
-| `ArcamPlayer.exe` (application installée) | `1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678` | [Rapport](https://www.virustotal.com/gui/file/1142aa6c09e94fb15d8a7b6d2d96bbb361fa720154be77890dbd648d6fc80678) | Aucune menace détectée le 25 décembre 2026 |
+| `ArcamPlayer-Setup-1.0.12.exe` (installateur) | `2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3` | [Rapport](https://www.virustotal.com/gui/file/2decdf5fc95b18b4ef364799488ee72812fe08ea55634bf665ca999711f9b6d3) | Aucune menace détectée le 28 décembre 2026 |
+| `ArcamPlayer.exe` (application installée) | `778df590a27bb7d88c8329cfc83f894b73b48af4fb04ca72b8d9bad95e1311b4` | [Rapport](https://www.virustotal.com/gui/file/778df590a27bb7d88c8329cfc83f894b73b48af4fb04ca72b8d9bad95e1311b4) | Aucune menace détectée le 28 décembre 2026 |
 
 Dans PowerShell, depuis le dossier du téléchargement :
 
 ```powershell
-Get-FileHash .\ArcamPlayer-Setup-1.0.10.exe -Algorithm SHA256
+Get-FileHash .\ArcamPlayer-Setup-1.0.12.exe -Algorithm SHA256
 ```
 
 <details>
@@ -78,11 +78,11 @@ Get-FileHash .\ArcamPlayer-Setup-1.0.10.exe -Algorithm SHA256
 
 <img src="docs/assets/defender-scan.png" alt="Analyse de l'installateur par Microsoft Defender" width="100%">
 
-L'installateur et l'application 1.0.10 ont été analysés avec les définitions 1.467.162.0. Pour analyser votre copie, clic droit sur le fichier, puis **Analyser avec Microsoft Defender**.
+L'installateur et l'application 1.0.12 ont été analysés avec les définitions 1.467.208.0. Pour analyser votre copie, clic droit sur le fichier, puis **Analyser avec Microsoft Defender**.
 
 </details>
 
-Arcam Player tourne en local et ne collecte donc aucune donnée. Vos clips ne sont jamais publiés en ligne et aucune recherche de mise à jour automatique n'est effectuée. S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir sa page dans le Microsoft Store. La désinstallation se fait depuis les paramètres Windows.
+Arcam Player tourne en local et ne collecte donc aucune donnée. Vos clips ne sont jamais publiés en ligne et aucune recherche de mise à jour automatique n'est effectuée : GitHub est contacté seulement quand vous cliquez sur « Vérifier » dans les Paramètres. S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir sa page dans le Microsoft Store. La désinstallation se fait depuis les paramètres Windows.
 
 ## Raccourcis
 

@@ -22,7 +22,7 @@ With the Microsoft Store version, Windows deletes this data when you uninstall t
 
 ## Internet
 
-Arcam Player sends nothing over the internet and does not check for updates by itself. The Microsoft Store can update the app, depending on your Windows settings.
+Arcam Player does not check for updates by itself. In the GitHub version, "Check" in Settings asks GitHub for the latest version, and "Install" downloads it from GitHub. GitHub then receives your IP address, as with any website. None of your clips or settings are sent. The Microsoft Store can update the app, depending on your Windows settings.
 
 If Windows is missing the extension needed to play a clip, the app can open that extension's page in the Microsoft Store. The Microsoft Store is covered by the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 
@@ -56,7 +56,7 @@ Avec la version Microsoft Store, Windows supprime ces données à la désinstall
 
 ## Internet
 
-Arcam Player n'envoie rien sur Internet et ne vérifie pas lui-même les mises à jour. Le Microsoft Store peut mettre l'application à jour, selon vos réglages Windows.
+Arcam Player ne vérifie pas lui-même les mises à jour. Dans la version GitHub, « Vérifier » dans les Paramètres demande la dernière version à GitHub, et « Installer » la télécharge depuis GitHub. GitHub reçoit alors votre adresse IP, comme tout site web. Aucun clip ni réglage n'est envoyé. Le Microsoft Store peut mettre l'application à jour, selon vos réglages Windows.
 
 S'il manque à Windows l'extension nécessaire pour lire un clip, l'application peut ouvrir la page de cette extension dans le Microsoft Store. Celui-ci est couvert par la [déclaration de confidentialité de Microsoft](https://privacy.microsoft.com/privacystatement).
 
